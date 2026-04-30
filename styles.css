@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f4fb;
+  color: #1a1a1a;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "nav nav"
+    "form table"
+    "footer footer";
+  gap: 20px;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+nav {
+  grid-area: nav;
+  text-align: center;
+  padding: 18px 0;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 14px 0;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  font-size: 0.95rem;
+  color: #4f4f4f;
+}
+
+section.formulario-panel {
+  grid-area: form;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+section.table-panel {
+  grid-area: table;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d9dee7;
+  border-radius: 10px;
+  background: #f9fbff;
+  font-size: 0.98rem;
+}
+
+input[type="text"]::placeholder,
+input[type="number"]::placeholder,
+input[type="email"]::placeholder {
+  color: #9ba5b3;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #3869f2;
+  color: #ffffff;
+  font-weight: 600;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+button:hover {
+  background: #2f57d1;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.formulario-panel-title {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #2b2b2b;
+}
+
+.barra-busqueda {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.barra-busqueda input {
+  flex: 1;
+  min-width: 0;
+}
+
+.table-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+.area-scrolleable {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+thead th {
+  text-align: left;
+  padding: 14px 12px;
+  font-size: 0.95rem;
+  color: #39415b;
+  background: #f4f6fc;
+  position: sticky;
+  top: 0;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e5e8f1;
+}
+
+td,
+th {
+  padding: 12px 12px;
+  font-size: 0.94rem;
+}
+
+tbody tr:hover {
+  background: #fbfbff;
+}
