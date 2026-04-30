@@ -1,0 +1,256 @@
+[
+	{
+		"estudiantes": [
+			{
+				"id": 1,
+				"nombre": "Juan Pérez",
+				"apellido": "García",
+				"edad": 20,
+				"email": "juan.perez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 2,
+				"nombre": "María López",
+				"apellido": "Sánchez",
+				"edad": 22,
+				"email": "maria.lopez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 3,
+				"nombre": "Carlos Gómez",
+				"apellido": "Fernández",
+				"edad": 21,
+				"email": "carlos.gomez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 4,
+				"nombre": "Ana",
+				"apellido": "Martínez",
+				"edad": 19,
+				"email": "ana.martinez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 5,
+				"nombre": "Luis",
+				"apellido": "Rodríguez",
+				"edad": 23,
+				"email": "luis.rodriguez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": false
+			},
+			{
+				"id": 6,
+				"nombre": "Lucía",
+				"apellido": "Díaz",
+				"edad": 20,
+				"email": "lucia.diaz@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 7,
+				"nombre": "Diego",
+				"apellido": "Torres",
+				"edad": 24,
+				"email": "diego.torres@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 8,
+				"nombre": "Elena",
+				"apellido": "Ruiz",
+				"edad": 21,
+				"email": "elena.ruiz@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 9,
+				"nombre": "Javier",
+				"apellido": "Vázquez",
+				"edad": 22,
+				"email": "javier.vazquez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": false
+			},
+			{
+				"id": 10,
+				"nombre": "Sofía",
+				"apellido": "Castro",
+				"edad": 20,
+				"email": "sofia.castro@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 11,
+				"nombre": "Andrés",
+				"apellido": "Romero",
+				"edad": 25,
+				"email": "andres.romero@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 12,
+				"nombre": "Paula",
+				"apellido": "Suárez",
+				"edad": 19,
+				"email": "paula.suarez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 13,
+				"nombre": "Mateo",
+				"apellido": "Blanco",
+				"edad": 21,
+				"email": "mateo.blanco@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 14,
+				"nombre": "Valeria",
+				"apellido": "Molina",
+				"edad": 22,
+				"email": "valeria.molina@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": false
+			},
+			{
+				"id": 15,
+				"nombre": "Nicolás",
+				"apellido": "Ortiz",
+				"edad": 20,
+				"email": "nicolas.ortiz@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 16,
+				"nombre": "Camila",
+				"apellido": "Delgado",
+				"edad": 23,
+				"email": "camila.delgado@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 17,
+				"nombre": "Santiago",
+				"apellido": "Morales",
+				"edad": 21,
+				"email": "santiago.morales@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 18,
+				"nombre": "Daniela",
+				"apellido": "Ramos",
+				"edad": 24,
+				"email": "daniela.ramos@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 19,
+				"nombre": "Tomas",
+				"apellido": "Herrera",
+				"edad": 19,
+				"email": "tomas.herrera@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": false
+			},
+			{
+				"id": 20,
+				"nombre": "Martina",
+				"apellido": "Medina",
+				"edad": 22,
+				"email": "martina.medina@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 21,
+				"nombre": "Felipe",
+				"apellido": "Vega",
+				"edad": 20,
+				"email": "felipe.vega@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": true
+			},
+			{
+				"id": 22,
+				"nombre": "Florencia",
+				"apellido": "Iglesias",
+				"edad": 21,
+				"email": "florencia.iglesias@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			},
+			{
+				"id": 23,
+				"nombre": "Joaquín",
+				"apellido": "Giménez",
+				"edad": 23,
+				"email": "joaquin.gimenez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "B",
+				"activo": true
+			},
+			{
+				"id": 24,
+				"nombre": "Victoria",
+				"apellido": "Ríos",
+				"edad": 20,
+				"email": "victoria.rios@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "A",
+				"activo": false
+			},
+			{
+				"id": 25,
+				"nombre": "Gabriel",
+				"apellido": "Méndez",
+				"edad": 24,
+				"email": "gabriel.mendez@gmail.com",
+				"carrera": "Ingeniería en Sistemas",
+				"comision": "C",
+				"activo": true
+			}
+		]
+	}
+]
