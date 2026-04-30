@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lacade</title>
+</head>
+<body>
+		<nav>
+			<h1>Lacade Server</h1>
+		</nav>
+  <section class="panel formulario-panel">
+    <h2 class="formulario-panel-title">Agregar alumno</h2>
+    <form id="formularioEstudiantes" action="/estudiantes" method="POST">
+				<input type="text" name="nombre" placeholder="Nombre" required>
+				<input type="text" name="apellido" placeholder="Apellido" required>
+				<input type="number" name="edad" placeholder="Edad" required>
+				<input type="email" name="email" placeholder="Email" required>
+				<input type="text" name="carrera" placeholder="Carrera" required>
+				<input type="text" name="comision" placeholder="Comisión" required>
+				<select name="estado" required>
+					<option value="activo">Activo</option>
+					<option value="inactivo">Inactivo</option>
+				</select>
+				<button type="submit">Agregar Estudiante</button>
+			</form>
+  </section>
+  <section class="panel table-panel">
+    <div class="barra-busqueda">
+      <input type="text" id="inputBusqueda" placeholder="Buscar por nombre/apellido">
+      <button type="button" id="searchButton">Buscar</button>
+    </div>
+    <div class="area-scrolleable">
+      <table id="tablaEstudiantes">
+					<thead>
+						<tr>
+							<th>Nombre</th>
+							<th>Apellido</th>
+							<th>Edad</th>
+							<th>Email</th>
+							<th>Carrera</th>
+							<th>Comisión</th>
+							<th>Estado</th>
+							<th>Acciones</th>
+						</tr>
+					</thead>
+					<tbody id="tablaEstudiantesBody">
+						<!-- Aquí se agregarán los estudiantes dinámicamente -->
+					</tbody>
+				</table>
+			</div>
+  </section>
+		<footer>
+			<p>&copy; 2026 Lacade Server by Ben Lopez</p>
+		</footer>
+</body>
+</html>
