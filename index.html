@@ -3,55 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lacade</title>
+  <title>Gestión de Alumnos</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-		<nav>
-			<h1>Lacade Server</h1>
-		</nav>
-  <section class="panel formulario-panel">
-    <h2 class="formulario-panel-title">Agregar alumno</h2>
-    <form id="formularioEstudiantes" action="/estudiantes" method="POST">
-				<input type="text" name="nombre" placeholder="Nombre" required>
-				<input type="text" name="apellido" placeholder="Apellido" required>
-				<input type="number" name="edad" placeholder="Edad" required>
-				<input type="email" name="email" placeholder="Email" required>
-				<input type="text" name="carrera" placeholder="Carrera" required>
-				<input type="text" name="comision" placeholder="Comisión" required>
-				<select name="estado" required>
-					<option value="activo">Activo</option>
-					<option value="inactivo">Inactivo</option>
-				</select>
-				<button type="submit">Agregar Estudiante</button>
-			</form>
-  </section>
-  <section class="panel table-panel">
-    <div class="barra-busqueda">
-      <input type="text" id="inputBusqueda" placeholder="Buscar por nombre/apellido">
-      <button type="button" id="searchButton">Buscar</button>
+  <h1>Panel de Administración</h1>
+
+  <div class="contenedor">
+    
+    <div class="seccion-formulario">
+      <h2 id="titulo-form">Agregar Alumno</h2>
+      <form id="form-alumnos">
+        <input type="hidden" id="alumno-id">
+        
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" required>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="comision">Comisión:</label>
+        <input type="text" id="comision" required>
+
+        <label for="activo">
+          <input type="checkbox" id="activo" checked> Alumno Activo
+        </label>
+
+        <button type="submit" id="btn-guardar">Guardar Alumno</button>
+        <button type="button" id="btn-cancelar" style="display: none;">Cancelar Edición</button>
+      </form>
     </div>
-    <div class="area-scrolleable">
-      <table id="tablaEstudiantes">
-					<thead>
-						<tr>
-							<th>Nombre</th>
-							<th>Apellido</th>
-							<th>Edad</th>
-							<th>Email</th>
-							<th>Carrera</th>
-							<th>Comisión</th>
-							<th>Estado</th>
-							<th>Acciones</th>
-						</tr>
-					</thead>
-					<tbody id="tablaEstudiantesBody">
-						<!-- Aquí se agregarán los estudiantes dinámicamente -->
-					</tbody>
-				</table>
-			</div>
-  </section>
-		<footer>
-			<p>&copy; 2026 Lacade Server by Ben Lopez</p>
-		</footer>	<script src="index.js"></script></body>
+
+    <div class="seccion-tabla">
+      <h2>Lista de Alumnos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre y Apellido</th>
+            <th>Edad</th>
+            <th>Email</th>
+            <th>Comisión</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-body">
+          </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
 </html>
